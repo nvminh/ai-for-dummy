@@ -1,4 +1,10 @@
 # Learner-facing requirements: everything you need to open and run the
-# lesson notebooks locally. Lesson 00 itself only uses the Python
-# standard library — Jupyter is here so you can open the notebooks.
+# lesson notebooks locally.
+# - Lessons 00–01 need no extra libraries (Lesson 00 uses only the Python
+#   standard library; Lesson 01 is browser-only).
+# - Lessons 02–04 (Part 1) use numpy, scikit-learn, and matplotlib.
+#   All of them are preinstalled in Google Colab.
 jupyterlab>=4.0
+numpy>=1.26
+scikit-learn>=1.4
+matplotlib>=3.8

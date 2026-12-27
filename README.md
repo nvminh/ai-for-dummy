@@ -2,7 +2,7 @@
 
 An example-first course that takes you from "I've heard of AI" to "I understand how it works — and I can build with it."
 
-Every lesson is one small thing you run first and understand second. No math beyond everyday arithmetic. No installs, no API keys, and no GPU for the first three parts — just a browser or Python 3.
+Every lesson is one small thing you run first and understand second. No math beyond everyday arithmetic. No API keys and no GPU are needed for the first three parts — just a browser (Google Colab) or Python 3 with the course requirements.
 
 **Start here → [Lesson 00 — Hello, AI](lessons/00-hello-ai/README.md)** (published)
 
@@ -29,7 +29,7 @@ Every lesson follows the same five-step rhythm:
 | Door | What you need | How |
 |---|---|---|
 | **Google Colab** (free online) | A Google account + a browser | Click the "Open in Colab" badge in any lesson README, then **Runtime → Run all** |
-| **JupyterLite** (free, no account) | A browser | Zero-account tab for Parts 0–2. *(The hosted site is planned for a later change; every foundational lesson is kept JupyterLite-compatible: standard library only, no network, no keys.)* |
+| **JupyterLite** (free, no account) | A browser | Zero-account tab for Parts 0–2. *(The hosted site is planned for a later change; every foundational lesson is kept JupyterLite-compatible: bundled libraries such as the standard library, numpy, and scikit-learn, with bundled or generated data — no network, no keys.)* |
 | **Local** | Python 3 | From the repo root: `pip install -r requirements.txt`, then run `jupyter lab` and open the lesson notebook |
 
 ## Course map
@@ -47,9 +47,9 @@ Every lesson follows the same five-step rhythm:
 
 | Lesson | Type | Status |
 |---|---|---|
-| 02 — A machine that learns from examples (first classifier) | ★ | planned |
-| 03 — Overfitting: passing the test, failing real life | ○ | planned |
-| 04 — Why accuracy lies (evaluation) | ★ | planned |
+| [02 — A machine that learns from examples (first classifier)](lessons/02-first-classifier/README.md) | ★ | **published** |
+| [03 — Overfitting: passing the test, failing real life](lessons/03-overfitting/README.md) | ○ | **published** |
+| [04 — Why accuracy lies (evaluation)](lessons/04-evaluation/README.md) | ★ | **published** |
 
 ### Part 2 — Neural Nets & Deep Learning
 

@@ -1,6 +1,7 @@
 # Maintainer-facing requirements: everything needed to run
-# scripts/validate.py (headless notebook execution). Learners do not
-# need any of these to run the lessons.
+# scripts/validate.py (headless notebook execution), including the
+# learner libraries the lesson notebooks import.
+-r requirements.txt
 nbclient>=0.10
 nbformat>=5.10
 ipykernel>=6.29
