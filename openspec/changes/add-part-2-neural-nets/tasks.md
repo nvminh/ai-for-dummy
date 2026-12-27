@@ -37,4 +37,4 @@
 
 - [x] 8.1 Run `python scripts/validate.py` in the dev environment and confirm all Lesson 05–09 notebooks execute headlessly and pass structure checks; verify deterministic outputs match the READMEs
 - [x] 8.2 Do a define-before-use review of Lessons 05–09 READMEs and notebooks; verify term cards, theory, Real vs Toy, and "You should see" match between README and notebooks
-- [ ] 8.3 Commit the lessons, requirements, glossary, README and change artifacts and push to `origin main`; verify the Lesson 05–09 Colab badge URLs return 200 and the GitHub READMEs render
+- [x] 8.3 Commit the lessons, requirements, glossary, README and change artifacts and push to `origin main`; verify the Lesson 05–09 Colab badge URLs return 200 and the GitHub READMEs render
