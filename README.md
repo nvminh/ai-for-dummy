@@ -41,7 +41,7 @@ Every lesson follows the same five-step rhythm:
 | Lesson | Type | Status |
 |---|---|---|
 | [00 — Hello, AI: build a next-word predictor in pure Python](lessons/00-hello-ai/README.md) | ★ | **published** |
-| 01 — Using a chat AI well (browser only, no code) | ○ | planned |
+| [01 — Using a chat AI well (browser only, no code)](lessons/01-chat-ai/README.md) | ○ | **published** |
 
 ### Part 1 — Classical ML
 
@@ -85,6 +85,9 @@ Every lesson follows the same five-step rhythm:
 ## What you will understand: models & theories per part
 
 All of these are covered from a basic perspective — definition, everyday analogy, step-by-step mechanism, everyday arithmetic, and a Real-vs-Toy note.
+
+### Part 0 — Hello, AI
+next-word prediction; counting-based probability; greedy vs random choice; language model; tokens; chat AI; prompt engineering; context window; few-shot examples; chain-of-thought; instruction tuning; temperature; hallucination
 
 ### Part 1 — Classical ML
 AI vs ML vs deep learning; supervised, unsupervised, reinforcement learning; data, features, labels; linear regression; logistic regression; k-nearest neighbors; decision tree & random forest; naive Bayes; k-means; SVM; loss/error; overfitting & underfitting; train/test split; accuracy, precision, recall, F1, confusion matrix
