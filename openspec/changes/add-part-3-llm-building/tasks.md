@@ -44,4 +44,4 @@
 
 - [x] 9.1 Run `python scripts/validate.py` in the dev environment with no API key and confirm all Lesson 10–15 notebooks execute headlessly and pass structure checks; verify no key is printed anywhere in outputs
 - [x] 9.2 Do a define-before-use review of Lessons 10–15 READMEs and notebooks; verify term cards, theory, Real vs Toy, and "You should see" match between README and notebooks
-- [ ] 9.3 Commit the lessons, `shared/llm.py`, glossary, README and change artifacts and push to `origin main`; verify the Lesson 10–15 Colab badge URLs return 200 and the GitHub READMEs render
+- [x] 9.3 Commit the lessons, `shared/llm.py`, glossary, README and change artifacts and push to `origin main`; verify the Lesson 10–15 Colab badge URLs return 200 and the GitHub READMEs render
