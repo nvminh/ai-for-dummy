@@ -2,6 +2,7 @@
 # scripts/validate.py (headless notebook execution), including the
 # learner libraries the lesson notebooks import.
 -r requirements.txt
+-r requirements-torch.txt
 nbclient>=0.10
 nbformat>=5.10
 ipykernel>=6.29

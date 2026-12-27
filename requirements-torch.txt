@@ -1,0 +1,8 @@
+# Learner-facing requirements for the PyTorch lessons (07 and 08).
+# Google Colab already has torch and torchvision preinstalled.
+# Locally, from the repository root:
+#   pip install -r requirements.txt -r requirements-torch.txt
+# Note: on older Intel Macs, pip may only find PyTorch 2.2.x — that is fine.
+# Google Colab always has a current version preinstalled.
+torch>=2.2
+torchvision>=0.17

@@ -29,8 +29,8 @@ Every lesson follows the same five-step rhythm:
 | Door | What you need | How |
 |---|---|---|
 | **Google Colab** (free online) | A Google account + a browser | Click the "Open in Colab" badge in any lesson README, then **Runtime → Run all** |
-| **JupyterLite** (free, no account) | A browser | Zero-account tab for Parts 0–2. *(The hosted site is planned for a later change; every foundational lesson is kept JupyterLite-compatible: bundled libraries such as the standard library, numpy, and scikit-learn, with bundled or generated data — no network, no keys.)* |
-| **Local** | Python 3 | From the repo root: `pip install -r requirements.txt`, then run `jupyter lab` and open the lesson notebook |
+| **JupyterLite** (free, no account) | A browser | Zero-account tab for Parts 0–2 except the PyTorch lessons (07–08), which run in Colab or local Python. *(The hosted site is planned for a later change; lessons using libraries available in Pyodide — standard library, numpy, scikit-learn — are kept JupyterLite-compatible with bundled or generated data: no network, no keys. Lesson 08 downloads a small pretrained model at runtime.)* |
+| **Local** | Python 3 | From the repo root: `pip install -r requirements.txt` (plus `-r requirements-torch.txt` for Lessons 07–08), then run `jupyter lab` and open the lesson notebook |
 
 ## Course map
 
@@ -55,11 +55,11 @@ Every lesson follows the same five-step rhythm:
 
 | Lesson | Type | Status |
 |---|---|---|
-| 05 — A neuron by hand | ★ | planned |
-| 06 — A neural network from scratch (digits) | ★ | planned |
-| 07 — The same network in PyTorch | ★ | planned |
-| 08 — Transfer learning: a giant model in 10 lines | ○ | planned |
-| 09 — Embeddings: meaning as numbers | ★ | planned |
+| [05 — A neuron by hand](lessons/05-neuron-by-hand/README.md) | ★ | **published** |
+| [06 — A neural network from scratch (digits)](lessons/06-nn-from-scratch/README.md) | ★ | **published** |
+| [07 — The same network in PyTorch](lessons/07-pytorch/README.md) | ★ | **published** |
+| [08 — Transfer learning: a giant model in 10 lines](lessons/08-transfer-learning/README.md) | ○ | **published** |
+| [09 — Embeddings: meaning as numbers](lessons/09-embeddings/README.md) | ★ | **published** |
 
 ### Part 3 — Language Models & Building
 
