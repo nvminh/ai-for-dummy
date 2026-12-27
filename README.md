@@ -87,11 +87,13 @@ Never paste your key into a notebook cell and never commit it. Without a key, Pa
 
 | Lesson | Type | Status |
 |---|---|---|
-| 16 — Hallucination & how to verify | ★ | planned |
-| 17 — Bias, privacy, cost | ○ | planned |
-| 18 — Capstone: build and share | ★ | planned |
+| [16 — Hallucination & how to verify](lessons/16-hallucination/README.md) | ★ | **published** |
+| [17 — Bias, privacy, cost](lessons/17-bias-privacy-cost/README.md) | ○ | **published** |
+| [18 — Capstone: build and share](lessons/18-capstone/README.md) | ★ | **published** |
 
-*(Part 3 and later lessons use a free LLM API key — stored in Colab Secrets or a local `.env`, never committed to the repo.)*
+*(Part 3 and later lessons use a free LLM API key — stored in Colab Secrets or a local `.env`, never committed to the repo. The Lesson 18 capstone's optional Gradio user interface needs one install line: `%pip install -q gradio` in Colab, or `pip install gradio` locally.)*
+
+**All lessons 00–18 are published.**
 
 ## What you will understand: models & theories per part
 
