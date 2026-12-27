@@ -1,0 +1,4 @@
+# Learner-facing requirements: everything you need to open and run the
+# lesson notebooks locally. Lesson 00 itself only uses the Python
+# standard library — Jupyter is here so you can open the notebooks.
+jupyterlab>=4.0
