@@ -29,7 +29,7 @@
 
 ## 5. Publish and cross-door verification
 
-- [ ] 5.1 Create a public GitHub repository (with user approval) and push; replace the badge placeholder owner/repo with the real `<owner>/<repo>`; verify the "Open in Colab" badge opens the lesson notebook in Colab
+- [x] 5.1 Create a public GitHub repository (with user approval) and push; replace the badge placeholder owner/repo with the real `<owner>/<repo>`; verify the "Open in Colab" badge opens the lesson notebook in Colab
 - [ ] 5.2 Run `lesson.ipynb` top-to-bottom in Google Colab (online door) and in a local Jupyter in a fresh environment (local door); verify both complete with the same generated sentence and success marker
 - [x] 5.3 Confirm JupyterLite compatibility by review: Lesson 00 imports only stdlib, performs no file I/O, no network calls, no `input()`, and no shell magics; record in the README that a hosted JupyterLite site is deferred to a later change
 - [x] 5.4 Do a define-before-use review of Lesson 00's README and notebook: verify every technical term appears only after its plain-language definition, and that the "Concepts & Definitions", "Theory in plain words", and "Real vs Toy" sections in the notebook match the README
