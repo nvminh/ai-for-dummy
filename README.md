@@ -2,7 +2,7 @@
 
 An example-first course that takes you from "I've heard of AI" to "I understand how it works — and I can build with it."
 
-Every lesson is one small thing you run first and understand second. No math beyond everyday arithmetic. No API keys and no GPU are needed for the first three parts — just a browser (Google Colab) or Python 3 with the course requirements.
+Every lesson is one small thing you run first and understand second. No math beyond everyday arithmetic. Parts 0–2 need no API keys and no GPU — just a browser (Google Colab) or Python 3 with the course requirements. Parts 3–4 use a free API key.
 
 **Start here → [Lesson 00 — Hello, AI](lessons/00-hello-ai/README.md)** (published)
 
@@ -31,6 +31,17 @@ Every lesson follows the same five-step rhythm:
 | **Google Colab** (free online) | A Google account + a browser | Click the "Open in Colab" badge in any lesson README, then **Runtime → Run all** |
 | **JupyterLite** (free, no account) | A browser | Zero-account tab for Parts 0–2 except the PyTorch lessons (07–08), which run in Colab or local Python. *(The hosted site is planned for a later change; lessons using libraries available in Pyodide — standard library, numpy, scikit-learn — are kept JupyterLite-compatible with bundled or generated data: no network, no keys. Lesson 08 downloads a small pretrained model at runtime.)* |
 | **Local** | Python 3 | From the repo root: `pip install -r requirements.txt` (plus `-r requirements-torch.txt` for Lessons 07–08), then run `jupyter lab` and open the lesson notebook |
+
+## Free API key (Parts 3 and 4)
+
+Parts 0–2 need no accounts or keys beyond your browser. Lessons 10–16 and 18 call a free-tier LLM API (Google AI Studio / Gemini) from code:
+
+1. Create a free API key at https://aistudio.google.com/apikey — no payment details needed.
+2. **In Google Colab:** click the key icon in the left sidebar, add a secret named `GEMINI_API_KEY`, and paste your key as its value.
+   **Locally:** set the environment variable `GEMINI_API_KEY`, or put `GEMINI_API_KEY=your-key` in a `.env` file at the repo root (it is git-ignored).
+3. Run the notebook's setup cell — it prints whether a key was found.
+
+Never paste your key into a notebook cell and never commit it. Without a key, Part 3 notebooks still run their key-free parts and print friendly setup instructions. Free tiers have rate limits; if you hit one, wait a moment and try again.
 
 ## Course map
 
@@ -65,12 +76,12 @@ Every lesson follows the same five-step rhythm:
 
 | Lesson | Type | Status |
 |---|---|---|
-| 10 — How an LLM predicts the next token | ★ | planned |
-| 11 — Prompting patterns (zero-shot, few-shot, chain-of-thought) | ★ | planned |
-| 12 — Structured output & function calling | ★ | planned |
-| 13 — RAG: chat with your own documents | ★ | planned |
-| 14 — A tiny agent | ○ | planned |
-| 15 — When to fine-tune / run open models (Ollama) | ○ | planned |
+| [10 — How an LLM predicts the next token](lessons/10-next-token/README.md) | ★ | **published** |
+| [11 — Prompting patterns (zero-shot, few-shot, chain-of-thought)](lessons/11-prompting-patterns/README.md) | ★ | **published** |
+| [12 — Structured output & function calling](lessons/12-structured-output/README.md) | ★ | **published** |
+| [13 — RAG: chat with your own documents](lessons/13-rag/README.md) | ★ | **published** |
+| [14 — A tiny agent](lessons/14-agent/README.md) | ○ | **published** |
+| [15 — When to fine-tune / run open models (Ollama)](lessons/15-finetuning-open-models/README.md) | ○ | **published** |
 
 ### Part 4 — Build & Be Safe
 
@@ -103,7 +114,7 @@ hallucination; evals & benchmarks; bias & fairness; privacy; cost & compute; gua
 
 ## For maintainers
 
-Validate every lesson notebook and the glossary structure with one command:
+Validate every lesson notebook and the glossary structure with one command (Part 3 notebooks skip their API calls when `GEMINI_API_KEY` is not set, so validation needs no key):
 
 ```bash
 pip install -r requirements-dev.txt

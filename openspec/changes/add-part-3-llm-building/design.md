@@ -72,3 +72,12 @@ Greenfield addition after Part 2. Rollback: delete `lessons/10…15` folders and
 
 - Exact Gemini model id / REST path at build time (single constant; verify against current free tier).
 - Exact bundled notes text and sample questions for Lesson 13 and the tools for Lesson 14 — decided during authoring.
+
+## Implementation Notes
+
+- Verified at build time (2026-12-27): Google AI Studio's REST base is
+  `https://generativelanguage.googleapis.com/v1beta/models`, authenticated with the
+  `x-goog-api-key` header. `shared/llm.py` uses `MODEL = "gemini-flash-latest"` (a
+  rolling alias for the current free-tier Flash model, so the course survives model
+  renames) and `EMBED_MODEL = "gemini-embedding-001"`. Both are single constants in
+  `shared/llm.py` — change them there if the free tier changes.
